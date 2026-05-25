@@ -1,0 +1,14 @@
+# 忽略包含敏感信息的脚本
+gh_login.ps1
+gh_login2.ps1
+gh_login3.ps1
+check_gh.ps1
+gh_auth.ps1
+skill_pack.ps1
+skill_pack2.ps1
+skill_pack3.ps1
+
+# 其他忽略项
+*.log
+node_modules/
+.env
